@@ -1,0 +1,23 @@
+<div class="container">
+  <h2>Prueba Tecnica</h2>
+ 
+  <form class="form">
+    <label for="title">Título:</label>
+    <input type="text" id="title" [(ngModel)]="post.title" name="title" placeholder="Escribe un título...">
+ 
+    <label for="body">Contenido:</label>
+    <textarea id="body" [(ngModel)]="post.body" name="body" placeholder="Escribe el contenido..."></textarea>
+ 
+    <div class="btn-group">
+      <button type="button" class="btn create" (click)="createPost()">Crear (POST)</button>
+      <button type="button" class="btn get" (click)="getPost()">Obtener (GET)</button>
+      <button type="button" class="btn update" (click)="updatePost()">Actualizar (PUT)</button>
+      <button type="button" class="btn delete" (click)="deletePost()">Eliminar (DELETE)</button>
+    </div>
+  </form>
+ 
+  <div class="response" *ngIf="response">
+    <h3>📌 Respuesta API:</h3>
+    <pre>{{ response | json }}</pre>
+  </div>
+</div>

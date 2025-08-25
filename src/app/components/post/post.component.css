@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+ 
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f0f4f9;
+  color: #333;
+}
+ 
+.container {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+ 
+h2 {
+  text-align: center;
+  font-weight: 600;
+  color: #2a4d69;
+  margin-bottom: 1.5rem;
+}
+ 
+.form label {
+  display: block;
+  margin-top: 1rem;
+  font-weight: 600;
+  color: #2a4d69;
+}
+ 
+input, textarea {
+  width: 100%;
+  padding: 0.8rem;
+  margin-top: 0.4rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+ 
+input:focus, textarea:focus {
+  border-color: #4a90e2;
+  outline: none;
+  box-shadow: 0 0 6px rgba(74, 144, 226, 0.4);
+}
+ 
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+ 
+
+.btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 1.5rem;
+  justify-content: center;
+}
+ 
+.btn {
+  padding: 0.7rem 1.4rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  color: white;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+ 
+.btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+ 
+.create { background: #4caf50; }   
+.get    { background: #2196f3; } 
+.update { background: #ff9800; }  
+.delete { background: #f44336; }   
+ 
+
+.response {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background: #f9fbfd;
+  border-left: 6px solid #2196f3;
+  border-radius: 8px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #2a4d69;
+}
+ 
+.response h3 {
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+ 
+pre {
+  background: #eef3f9;
+  padding: 1rem;
+  border-radius: 6px;
+  overflow-x: auto;
+}
